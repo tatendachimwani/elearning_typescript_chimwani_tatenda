@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>LMS Landing Page</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-blue-50 text-gray-800">
+
+<!-- HEADER -->
+<header class="bg-white shadow px-6 py-4 flex justify-between items-center">
+
+  <h1 class="text-2xl font-bold text-blue-900">
+    Chi_Hub Learning
+  </h1>
+
+  <nav class="space-x-4 text-sm font-medium">
+    <a href="./src/pages/course-dashboard.html" class="text-blue-700 hover:text-blue-900">Courses</a>
+    <a href="./src/pages/login.html" class="text-blue-700 hover:text-blue-900">Login</a>
+    <a href="./src/pages/registration.html" class="text-green-600 hover:text-green-800">Register</a>
+  </nav>
+
+</header>
+
+<!-- HERO -->
+<section class="relative text-white overflow-hidden">
+
+  <!-- BACKGROUND IMAGE -->
+  <div class="absolute inset-0">
+    <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f"
+         class="w-full h-full object-cover" />
+    <div class="absolute inset-0 bg-gradient-to-br from-blue-900/90 via-blue-800/80 to-blue-700/90"></div>
+  </div>
+
+  <!-- CONTENT -->
+  <div class="relative max-w-7xl mx-auto px-6 py-24 grid md:grid-cols-2 gap-12 items-center">
+
+    <!-- LEFT CONTENT -->
+    <div class="text-center md:text-left">
+      <h2 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold leading-tight mb-6 tracking-tight">
+        Learn Anytime, <br class="hidden sm:block"/> Anywhere
+      </h2>
+      <p class="text-blue-100 text-lg sm:text-xl mb-8 max-w-xl mx-auto md:mx-0 leading-relaxed">
+        Join thousands of students, instructors, and admins on one powerful learning platform designed for growth.
+      </p>
+
+      <!-- CTA BUTTONS -->
+      <div class="flex flex-col sm:flex-row gap-4 justify-center md:justify-start">
+
+        <a href="./src/pages/registration.html"
+           class="bg-white text-blue-900 px-8 py-3 rounded-xl font-semibold shadow-lg hover:bg-blue-100 hover:scale-105 transition duration-300">
+          🚀 Get Started
+        </a>
+
+        <a href="./src/pages/course-dashboard.html"
+           class="border border-white px-8 py-3 rounded-xl font-medium hover:bg-white hover:text-blue-900 hover:scale-105 transition duration-300">
+          Browse Courses
+        </a>
+      </div>
+    </div>
+
+    <!-- RIGHT CONTENT -->
+    <div class="flex justify-center">
+
+      <div class="bg-white/10 backdrop-blur-xl border border-white/20 p-8 rounded-3xl shadow-2xl w-full max-w-md">
+
+        <p class="text-sm text-blue-200 mb-4 tracking-wide uppercase">
+          📊 Platform Stats
+        </p>
+
+        <div class="space-y-4 text-white text-lg">
+
+          <div class="flex justify-between">
+            <span>👨‍🎓 Students</span>
+            <span class="font-bold">10,000+</span>
+          </div>
+
+          <div class="flex justify-between">
+            <span>📚 Courses</span>
+            <span class="font-bold">500+</span>
+          </div>
+
+          <div class="flex justify-between">
+            <span>👩‍🏫 Instructors</span>
+            <span class="font-bold">120+</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+<!-- STATS -->
+<section class="relative py-14">
+
+  <!-- smooth transition from hero -->
+  <div class="absolute inset-0 bg-gradient-to-b from-blue-950 via-blue-900 to-blue-50"></div>
+
+  <div class="relative max-w-6xl mx-auto px-6 grid grid-cols-1 sm:grid-cols-3 gap-6">
+
+    <div class="bg-white/10 backdrop-blur-xl border border-white/20 rounded-2xl p-6 text-center shadow-lg">
+      <h3 class="text-sm uppercase tracking-widest text-blue-100">Total Courses</h3>
+      <p id="stat_courses" class="text-3xl font-bold text-white mt-2">0</p>
+    </div>
+
+    <div class="bg-white/10 backdrop-blur-xl border border-white/20 rounded-2xl p-6 text-center shadow-lg">
+      <h3 class="text-sm uppercase tracking-widest text-blue-100">Students</h3>
+      <p id="stat_students" class="text-3xl font-bold text-white mt-2">0</p>
+    </div>
+
+    <div class="bg-white/10 backdrop-blur-xl border border-white/20 rounded-2xl p-6 text-center shadow-lg">
+      <h3 class="text-sm uppercase tracking-widest text-blue-100">Enrollments</h3>
+      <p id="stat_enrollments" class="text-3xl font-bold text-white mt-2">0</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- FEATURES -->
+<section id="features" class="relative py-24">
+
+  <!-- soft background continuation (no gray block anymore) -->
+  <div class="absolute inset-0 bg-gradient-to-b from-blue-50 via-white to-white"></div>
+
+  <div class="relative max-w-6xl mx-auto px-6">
+
+    <!-- HEADER -->
+    <div class="text-center mb-14">
+      <h2 class="text-3xl font-bold text-blue-900">
+        Why Choose Our Platform
+      </h2>
+
+      <p class="text-gray-500 mt-2">
+        Built for students, instructors, and growth
+      </p>
+    </div>
+
+    <!-- CARDS -->
+    <div class="grid sm:grid-cols-2 md:grid-cols-3 gap-8">
+
+      <div class="bg-white/80 backdrop-blur-md border border-blue-100 rounded-2xl p-6 shadow-sm hover:shadow-lg transition hover:-translate-y-1">
+        <h3 class="font-bold text-blue-900 mb-2 text-lg">📚 Smart Learning</h3>
+        <p class="text-gray-600">Structured courses with real progress tracking.</p>
+      </div>
+
+      <div class="bg-white/80 backdrop-blur-md border border-blue-100 rounded-2xl p-6 shadow-sm hover:shadow-lg transition hover:-translate-y-1">
+        <h3 class="font-bold text-blue-900 mb-2 text-lg">👩‍🏫 Expert Instructors</h3>
+        <p class="text-gray-600">Learn from industry professionals.</p>
+      </div>
+
+      <div class="bg-white/80 backdrop-blur-md border border-blue-100 rounded-2xl p-6 shadow-sm hover:shadow-lg transition hover:-translate-y-1">
+        <h3 class="font-bold text-blue-900 mb-2 text-lg">📈 Analytics</h3>
+        <p class="text-gray-600">Track your growth and performance.</p>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+
+<!-- FEATURED COURSES -->
+<section class="max-w-6xl mx-auto py-20 px-6">
+
+  <div class="text-center mb-14">
+    <div>
+      <h2 class="text-3xl font-bold text-blue-900">⭐ Featured Courses</h2>
+      <p class="text-gray-500 text-sm">Hand-picked courses for you</p>
+    </div>
+
+    <a href="./src/pages/course-dashboard.html"
+       class="text-blue-700 text-sm font-medium hover:underline">
+       View All →
+    </a>
+  </div>
+
+  <div id="featured_courses"
+       class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+  </div>
+
+</section>
+
+
+<!-- TOP COURSES (HERO STYLE SECTION) -->
+<section class="relative py-24">
+
+  <!-- BACKGROUND -->
+  <div class="absolute inset-0">
+    <img src="/coding.jpg" class="w-full h-full object-cover"/>
+    <div class="absolute inset-0 bg-gradient-to-r from-blue-900/90 to-blue-800/80"></div>
+  </div>
+
+  <!-- CONTENT -->
+  <div class="relative max-w-6xl mx-auto px-6">
+
+    <div class="text-center mb-14">
+      <h2 class="text-3xl font-bold mb-2">
+        🔥 Top Rated Courses
+      </h2>
+      <p class="text-blue-200 text-sm">
+        Highest rated by students worldwide
+      </p>
+    </div>
+
+    <div id="top_courses"
+         class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- POPULAR COURSES -->
+<section id="courses" class="py-20 bg-gray-50">
+
+  <div class="text-center mb-14">
+
+    <div class="mb-8">
+      <h2 class="text-3xl font-bold text-blue-900">
+        📚 Popular Courses
+      </h2>
+      <p class="text-gray-500 text-sm">
+        Most enrolled courses on the platform
+      </p>
+    </div>
+
+    <div id="home_courses"
+         class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- INSTRUCTORS -->
+<section class="max-w-6xl mx-auto py-20 px-6">
+
+  <div class="text-center mb-14">
+    <h2 class="text-2xl font-bold text-blue-900">
+      👨‍🏫 Top Instructors
+    </h2>
+  </div>
+
+  <div id="instructors"
+       class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6">
+  </div>
+</section>
+
+
+<!-- TESTIMONIALS -->
+<section id="testimonials_section" class="py-24 bg-gradient-to-b from-blue-50 to-white">
+
+  <div class="max-w-6xl mx-auto px-6">
+
+    <!-- HEADER -->
+    <div class="text-center mb-14">
+
+      <h2 class="text-3xl sm:text-4xl font-bold text-blue-900 mb-3">
+        What Students Say
+      </h2>
+
+      <p class="text-gray-600 max-w-2xl mx-auto">
+        Real feedback from learners across the platform.
+      </p>
+
+    </div>
+
+    <!-- GRID -->
+    <div id="testimonials_container"
+         class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+
+      <!-- TESTIMONIAL CARD (DYNAMIC TEMPLATE) -->
+      <!-- Example structure for JS rendering -->
+
+      <div class="bg-white rounded-2xl shadow-sm hover:shadow-lg transition p-6 border border-blue-100">
+
+        <!-- QUOTE -->
+        <div class="text-blue-700 text-4xl mb-3">“</div>
+
+        <!-- MESSAGE -->
+        <p class="text-gray-600 text-sm leading-relaxed mb-5">
+          This platform completely changed how I learn. The courses are clear and easy to follow.
+        </p>
+
+        <!-- RATING -->
+        <div class="text-yellow-400 text-sm mb-4">
+          ⭐⭐⭐⭐⭐
+        </div>
+
+        <!-- USER -->
+        <div class="flex items-center gap-3">
+
+          <!-- AVATAR -->
+          <div class="w-10 h-10 rounded-full bg-blue-200 flex items-center justify-center text-blue-800 font-bold">
+            S
+          </div>
+
+          <div>
+            <p class="font-semibold text-blue-900 text-sm">Student Name</p>
+            <p class="text-xs text-gray-500">Web Development Course</p>
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+</section>
+   
+<!-- CTA -->
+<section class="bg-white text-center p-10 shadow">
+  <h2 class="text-2xl font-bold text-blue-900 mb-2">Start Learning Today</h2>
+  <p class="text-gray-600 mb-4">Join a growing global learning community</p>
+  <a href="./src/pages/registration.html" class="bg-blue-700 text-white px-6 py-3 rounded-lg hover:bg-blue-800">Get Started</a>
+</section>
+
+
+
+<!-- TRUSTED  -->
+<section class="py-10 text-center">
+  <p class="text-gray-500 mb-4">Trusted by learners worldwide</p>
+  <div class="flex justify-center gap-6 text-gray-400">
+    <span>Google</span>
+    <span>Microsoft</span>
+    <span>Amazon</span>
+  </div>
+</section>
+
+<footer class="bg-gray-900 text-gray-400 py-10 text-center">
+  <p>© 2026 LMS Platform. All rights reserved.</p>
+</footer>
+
+</body>
+<script type="module" src="./dist/main.js"></script>
+</html>

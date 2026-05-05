@@ -1,0 +1,1 @@
+{"version":3,"file":"nav.d.ts","sourceRoot":"","sources":["../../src/interfaces/nav.ts"],"names":[],"mappings":"AAAA,MAAM,MAAM,QAAQ,GAChB,WAAW,GACX,SAAS,GACT,OAAO,GACP,UAAU,GACV,aAAa,GACb,OAAO,GACP,cAAc,CAAC;AAEnB,MAAM,MAAM,aAAa,GACrB,WAAW,GACX,SAAS,GACT,UAAU,GACV,OAAO,GACP,cAAc,GACd,SAAS,CAAC;AAEd,MAAM,MAAM,UAAU,GAClB,WAAW,GACX,SAAS,GACT,SAAS,GACT,cAAc,CAAC"}

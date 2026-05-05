@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Student Dashboard</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-blue-50 min-h-screen text-gray-800">
+
+<!-- SIDEBAR -->
+<aside class="fixed top-0 left-0 h-full w-64 bg-blue-900 text-white p-5 flex flex-col">
+
+  <!-- TOP SECTION -->
+  <div>
+    <h1 class="text-xl font-bold mb-6">Student Panel</h1>
+
+    <a href="./student-dashboard.html" class="block p-2 rounded hover:bg-blue-700">Dashboard</a>
+    <a id="nav_student_courses" class="block p-2 rounded hover:bg-blue-700">Courses</a>
+    <a id="nav_student_profile" class="block p-2 rounded hover:bg-blue-700">Profile</a>
+    <a id="nav_student_testimonials" class="block p-2 rounded hover:bg-blue-700">Testimonials</a>
+  </div>
+
+  <!-- BOTTOM SECTION (LOGOUT PUSHED DOWN) -->
+  <div class="mt-auto">
+    <button id="btn_logout"
+      class="block w-full text-left p-2 rounded hover:bg-red-600 bg-red-500">
+      Logout
+    </button>
+  </div>
+
+</aside>
+
+<!-- MAIN WRAPPER -->
+<div class="ml-64">
+
+  <!-- TOP BAR -->
+  <header class="bg-white shadow px-6 py-4 border-b border-blue-100">
+    <h2 class="text-xl font-bold text-blue-900">My Learning Dashboard</h2>
+  </header>
+
+  <!-- CONTENT -->
+  <main class="p-6 max-w-7xl mx-auto space-y-6">
+
+    <!-- PROFILE -->
+    <section id="section_profile" class="bg-white p-5 rounded-xl shadow border border-blue-100">
+
+      <h3 class="text-blue-900 font-bold mb-4">My Profile</h3>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+        <input id="student_name" class="border border-blue-200 p-3 rounded-lg focus:ring-2 focus:ring-blue-500 outline-none" placeholder="Name">
+        <input id="student_email" class="border border-blue-200 p-3 rounded-lg focus:ring-2 focus:ring-blue-500 outline-none" placeholder="Email">
+        <input id="student_password" class="border border-blue-200 p-3 rounded-lg focus:ring-2 focus:ring-blue-500 outline-none" placeholder="Password">
+        <input id="student_phone" class="border border-blue-200 p-3 rounded-lg focus:ring-2 focus:ring-blue-500 outline-none" placeholder="Phone">
+        <select id="student_gender" class="border border-blue-200 p-3 rounded-lg focus:ring-2 focus:ring-blue-500 outline-none">
+          <option value="">Gender</option>
+          <option value="male">Male</option>
+          <option value="female">Female</option>
+          <option value="other">Other</option>
+        </select>
+        <input id="student_dob" type="date" class="border border-blue-200 p-3 rounded-lg focus:ring-2 focus:ring-blue-500 outline-none">
+      </div>
+
+      <textarea id="student_address" class="mt-4 w-full border border-blue-200 p-3 rounded-lg focus:ring-2 focus:ring-blue-500 outline-none" placeholder="Address"></textarea>
+      <button id="btn_student_save_profile"class="mt-4 bg-blue-700 hover:bg-blue-800 text-white px-5 py-2 rounded-lg transition">
+        Save Profile </button>
+    </section>
+
+    <!-- COURSE SUMMARY -->
+    <div id="student_course_count" class="bg-white p-4 rounded-xl shadow border-l-4 border-blue-600 font-semibold text-blue-900">
+    </div>
+
+    <!-- COURSES -->
+    <section id="section_courses" class="bg-white p-5 rounded-xl shadow border border-blue-100">
+      <div id="student_courses_container" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+      </div>
+    </section>
+
+<section id="testimonial_form_section"
+         class="bg-white p-6 rounded-2xl shadow border border-blue-100 max-w-2xl mx-auto">
+
+  <h3 class="font-bold text-blue-900 mb-4 text-lg">
+    Leave a Testimonial
+  </h3>
+
+  <div class="space-y-3">
+
+    <input id="testimonial_course_id"
+      class="w-full border border-blue-200 p-3 rounded-lg focus:ring-2 focus:ring-blue-500 outline-none"
+      placeholder="Course ID (optional)">
+
+    <select id="testimonial_rating"
+      class="w-full border border-blue-200 p-3 rounded-lg focus:ring-2 focus:ring-blue-500 outline-none">
+
+      <option value="5">5 ⭐</option>
+      <option value="4">4 ⭐</option>
+      <option value="3">3 ⭐</option>
+      <option value="2">2 ⭐</option>
+      <option value="1">1 ⭐</option>
+
+    </select>
+
+    <textarea id="testimonial_message"
+      class="w-full border border-blue-200 p-3 rounded-lg focus:ring-2 focus:ring-blue-500 outline-none"
+      placeholder="Your feedback">
+    </textarea>
+
+    <button id="btn_submit_testimonial"
+      class="bg-blue-700 hover:bg-blue-800 text-white px-5 py-2 rounded-lg transition w-full">
+      Submit
+    </button>
+
+  </div>
+
+</section>
+
+  </main>
+
+</div>
+
+</body>
+<script type="module" src="../../dist/logic/logout.js"></script>
+<script type="module" src="../../dist/logic/student.js"></script>
+</html>
